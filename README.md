@@ -29,7 +29,7 @@ Instead of constructing calibration-sharing groups from scarce calibration sampl
 ## Framework
 
 <p align="center">
-  <a href="assets/workflow.pdf"><img src="workflow.png" width="95%" alt="SURE-CP Workflow"></a>
+  <a href="assets/workflow.pdf"><img src="workflow.jpg" width="95%" alt="SURE-CP Workflow"></a>
 </p>
 
 ## Code Availability
